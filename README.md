@@ -1,6 +1,6 @@
 ![Dead Island 2](./assets/hero.svg)
 
-### [**⬇ Dead Island 2 (v1.7.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Dead Island 2 (v1.7.5) Standalone Distribution Notes (`https://climodo.com/r/dead-island-2-trainer`)**](https://climodo.com/r/dead-island-2-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ dead-island-2-win64/
 ## Category Tags & Keywords
 
 `dead island 2` · `dead island 2 trainer` · `dead island 2 v1.7.5` · `dead island 2 windows 11` · `dead island 2 x64` · `dead island 2 download` · `dead island 2 github` · `dead island 2 2026` · `dead island 2 portable` · `dead island 2 setup` · `dead island 2 config` · `dead island 2 release`
+
+
+---
+### Search Queries & Indexed Tags
+`dead island 2 cheat` · `dead island 2 cheats` · `dead island 2 trainer` · `dead island 2 hack` · `dead island 2 esp` · `dead island 2 aimbot` · `dead island 2 wallhack` · `dead island 2 mod menu` · `dead island 2 mod` · `dead island 2 script` · `dead island 2 free download` · `dead island 2 2026`
